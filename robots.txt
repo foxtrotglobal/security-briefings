@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://foxtrotglobal.github.io/security-briefings/sitemap.xml
