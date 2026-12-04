@@ -34,5 +34,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add -A pdf img b64
+          git add -A .
           git commit -m "Add decoded PDF and images" && git push
