@@ -1,7 +1,7 @@
 name: decode-pdfs
 on:
   push:
-    paths: ['b64/**']
+    paths: ['b64/**.b64']
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,6 +13,12 @@ jobs:
       - name: Decode base64 assets
         run: |
           mkdir -p pdf
+          for p in b64/*.b64.p00; do
+            [ -e "$p" ] || continue
+            base="${p%.p00}"
+            cat "$base".p?? > "$base"
+            rm -f "$base".p??
+          done
           for f in b64/*.b64; do
             name=$(basename "$f" .b64)
             case "$name" in
@@ -21,11 +27,12 @@ jobs:
             esac
             echo "decoded $name"
           done
-          git rm -q -r b64
+          git rm -q -r --cached b64 || true
+          rm -rf b64
           ls -la pdf img || true
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add -A pdf img
+          git add -A pdf img b64
           git commit -m "Add decoded PDF and images" && git push
