@@ -3,9 +3,9 @@
 OSINT threat, safety and travel briefings for the public, published at **https://foxtrotglobal.github.io/security-briefings/**
 
 ## Posts
-- **OSINT Holiday 2026 Security Threat Assessment (Public Awareness Edition)**, 16 Dec 2026.
+- **OSINT Situation Report — Holiday 2026 (Dec 16, 2026 – Jan 2, 2027) (Public Awareness Edition)**, 16 Dec 2026.
   - Read online: https://foxtrotglobal.github.io/security-briefings/posts/holiday-2026.html
-  - PDF: https://foxtrotglobal.github.io/security-briefings/pdf/OSINT-Holiday-2026-Security-Threat-Assessment.pdf
+  - PDF: https://foxtrotglobal.github.io/security-briefings/pdf/OSINT-Situation-Report-Holiday-2026.pdf
 - **Hidden Cameras in Airbnb and Vrbo Rentals: Documented Cases and a 60-Second Check-In Sweep**, 4 Dec 2026.
   - https://foxtrotglobal.github.io/security-briefings/posts/airbnb-vrbo-hidden-cameras-check-in-sweep.html
 - **You Left the Room. Someone Came In: Hotel Room Privacy, Staff Access and What Travelers Can Do**, 4 Dec 2026.
