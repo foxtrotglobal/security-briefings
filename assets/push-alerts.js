@@ -72,6 +72,7 @@
       serviceWorkerPath: "security-briefings/OneSignalSDKWorker.js",
       serviceWorkerParam: { scope: "/security-briefings/" },
       notifyButton: { enable: false },
+      serviceWorkerOverrideForTypical: true,
       autoResubscribe: true
     }).then(function () {
       ready = true;
