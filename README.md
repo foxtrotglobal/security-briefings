@@ -3,6 +3,9 @@
 OSINT threat, safety and travel briefings for the public, published at **https://foxtrotglobal.github.io/security-briefings/**
 
 ## Posts
+- **OSINT Situation Report — U.S. Critical Infrastructure & FBI Private-Sector Briefings (Dec 17, 2026)**, 17 Dec 2026.
+  - Read online: https://foxtrotglobal.github.io/security-briefings/posts/fbi-critical-infrastructure-dec-2026.html
+  - PDF: https://foxtrotglobal.github.io/security-briefings/pdf/OSINT-Situation-Report-FBI-Critical-Infrastructure-Dec-2026.pdf
 - **OSINT Situation Report — Holiday 2026 (Dec 16, 2026 – Jan 2, 2027) (Public Awareness Edition)**, 16 Dec 2026.
   - Read online: https://foxtrotglobal.github.io/security-briefings/posts/holiday-2026.html
   - PDF: https://foxtrotglobal.github.io/security-briefings/pdf/OSINT-Situation-Report-Holiday-2026.pdf
