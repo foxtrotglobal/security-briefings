@@ -114,7 +114,11 @@
       var host = location.hostname;
       if (host === 'localhost' || host === '127.0.0.1' || window !== window.parent) { gcTrack(path, title); return true; }
       var q = '?p=' + encodeURIComponent(path) + '&t=' + encodeURIComponent(title) + '&e=true&s=' + window.screen.width + '&rnd=' + Math.random().toString(36).slice(2, 7);
-      fetch(s.getAttribute('data-goatcounter') + q, { keepalive: true, mode: 'no-cors', credentials: 'omit' }).catch(function(){});
+      var url = s.getAttribute('data-goatcounter') + q;
+      // sendBeacon (POST, same as count.js) survives the page being left; fall back to keepalive fetch.
+      var sent = false;
+      try { sent = !!(navigator.sendBeacon && navigator.sendBeacon(url)); } catch (e) {}
+      if (!sent) fetch(url, { keepalive: true, mode: 'no-cors', credentials: 'omit' }).catch(function(){});
       return true;
     } catch (e) { return false; }
   }
@@ -137,7 +141,7 @@
       if (ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey && !app.target && gcTrackNav('app/open-from-home', 'Open RSS App from homepage')) {
         ev.preventDefault();
         var dest = app.href;
-        setTimeout(function(){ location.href = dest; }, 300);
+        setTimeout(function(){ location.href = dest; }, 150);
       } else if (ev.metaKey || ev.ctrlKey || ev.shiftKey || app.target) {
         gcTrack('app/open-from-home', 'Open RSS App from homepage');
       }
