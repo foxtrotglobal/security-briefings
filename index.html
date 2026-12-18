@@ -110,12 +110,13 @@
   function gcTrackNav(path, title){
     try {
       var s = document.querySelector('script[data-goatcounter]');
-      if (!s || typeof window.goatcounter !== 'object' || !window.fetch) { gcTrack(path, title); return; }
+      if (!s || !window.fetch) { gcTrack(path, title); return true; }
       var host = location.hostname;
-      if (host === 'localhost' || host === '127.0.0.1' || window !== window.parent) { return; }
+      if (host === 'localhost' || host === '127.0.0.1' || window !== window.parent) { gcTrack(path, title); return true; }
       var q = '?p=' + encodeURIComponent(path) + '&t=' + encodeURIComponent(title) + '&e=true&s=' + window.screen.width + '&rnd=' + Math.random().toString(36).slice(2, 7);
       fetch(s.getAttribute('data-goatcounter') + q, { keepalive: true, mode: 'no-cors', credentials: 'omit' }).catch(function(){});
-    } catch (e) {}
+      return true;
+    } catch (e) { return false; }
   }
   function pdfName(href){
     try { var p = new URL(href, location.href).pathname; return decodeURIComponent(p.substring(p.lastIndexOf('/') + 1)) || 'unknown.pdf'; }
@@ -131,7 +132,16 @@
     }
     if (t.closest('[data-copy-feed]')) gcTrack('rss/copy-url', 'RSS Copy Feed URL');
     var app = t.closest('a[href="app/"]');
-    if (app) gcTrackNav('app/open-from-home', 'Open RSS App from homepage');
+    if (app) {
+      // Give the event a moment to leave before a same-tab navigation cancels it.
+      if (ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey && !app.target && gcTrackNav('app/open-from-home', 'Open RSS App from homepage')) {
+        ev.preventDefault();
+        var dest = app.href;
+        setTimeout(function(){ location.href = dest; }, 300);
+      } else if (ev.metaKey || ev.ctrlKey || ev.shiftKey || app.target) {
+        gcTrack('app/open-from-home', 'Open RSS App from homepage');
+      }
+    }
   }, true);
 })();
 </script>
