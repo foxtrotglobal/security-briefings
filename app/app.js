@@ -176,6 +176,7 @@
       if (p.id !== "email") { a.target = "_blank"; a.rel = "noopener noreferrer"; }
       a.dataset.sharePlatform = p.id;
       a.dataset.shareContext = target.context;
+      a.dataset.shareTitle = target.title;
       a.setAttribute("aria-label", "Share " + (target.context === "app" ? "app" : "report") + " on " + p.label);
       var ic = el("span", "so-ic"); ic.innerHTML = SHARE_ICONS[p.id]; ic.setAttribute("aria-hidden", "true");
       a.appendChild(ic);
@@ -187,6 +188,7 @@
     copy.dataset.sharePlatform = "copy";
     copy.dataset.shareContext = target.context;
     copy.dataset.shareUrl = target.url;
+    copy.dataset.shareTitle = target.title;
     copy.setAttribute("aria-label", "Copy link");
     var cic = el("span", "so-ic"); cic.innerHTML = SHARE_ICONS.copy; cic.setAttribute("aria-hidden", "true");
     copy.appendChild(cic);
@@ -209,6 +211,7 @@
   }
 
   function onShareGridClick(e) {
+    trackShareClick(e);
     var copy = e.target.closest('[data-share-platform="copy"]');
     if (copy) {
       var url = copy.dataset.shareUrl;
@@ -249,6 +252,50 @@
   }
   function reportTarget(it) {
     return { title: it.title, url: it.link, context: "report" };
+  }
+
+
+  /* ---------- Analytics (GoatCounter events; no-op if count.js is blocked) ---------- */
+  var SHARE_PLATFORMS = ["x", "facebook", "linkedin", "whatsapp", "reddit", "email", "copy", "native"];
+  function gcTrack(path, title) {
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: path, title: title, event: true });
+      }
+    } catch (e) {}
+  }
+  function pdfName(href) {
+    try { var p = new URL(href, location.href).pathname; return decodeURIComponent(p.substring(p.lastIndexOf("/") + 1)) || "unknown.pdf"; }
+    catch (e) { return "unknown.pdf"; }
+  }
+  function trackShareClick(e) {
+    var sh = e.target.closest("[data-share-platform]");
+    if (!sh) return;
+    var platform = sh.getAttribute("data-share-platform");
+    if (SHARE_PLATFORMS.indexOf(platform) === -1) return;
+    var context = sh.getAttribute("data-share-context") || "report";
+    var itemTitle = sh.dataset.shareTitle || (context === "app" ? APP_SHARE_TITLE : "");
+    if (!itemTitle) {
+      var grid = sh.closest(".share-grid");
+      if (grid && grid.id === "sheet-share-grid") itemTitle = $("sheet-title").textContent;
+      else itemTitle = $("share-subject").textContent;
+    }
+    gcTrack("share/" + platform + "/" + context, "Share (" + platform + "): " + itemTitle);
+  }
+  function trackLinkClicks(e) {
+    var a = e.target.closest("a[href]");
+    if (!a) return;
+    var promo = a.closest(".promo");
+    if (promo && promo.dataset.slot) {
+      var target = /apps\.apple\.com/i.test(a.href) ? "app-store" : "website";
+      var name = promo.dataset.slot === "stealthguard" ? "StealthGuard" : (promo.querySelector("h3") ? promo.querySelector("h3").textContent : promo.dataset.slot);
+      gcTrack("promo/" + promo.dataset.slot + "/" + target, "Promo Click: " + name + " (" + target + ")");
+      return;
+    }
+    if (/\.pdf$/i.test(new URL(a.href, location.href).pathname)) {
+      var fn = pdfName(a.href);
+      gcTrack("pdf/" + fn, "PDF Download: " + fn);
+    }
   }
 
   /* ---------- Rendering ---------- */
@@ -341,11 +388,13 @@
     if (slot.primaryCtaUrl && slot.primaryCtaLabel) {
       var a = el("a", "cta primary", slot.primaryCtaLabel);
       a.href = slot.primaryCtaUrl; a.target = "_blank"; a.rel = "noopener";
+      a.dataset.promoTarget = "app-store";
       ctas.appendChild(a);
     }
     if (slot.secondaryCtaUrl && slot.secondaryCtaLabel) {
       var s = el("a", "secondary", slot.secondaryCtaLabel);
       s.href = slot.secondaryCtaUrl; s.target = "_blank"; s.rel = "noopener";
+      s.dataset.promoTarget = "website";
       ctas.appendChild(s);
     }
     p.appendChild(ctas);
@@ -533,6 +582,7 @@
 
   /* ---------- Events ---------- */
   function bind() {
+    document.addEventListener("click", trackLinkClicks, true);
     $("feed").addEventListener("click", function (e) {
       var shr = e.target.closest("[data-share]");
       if (shr) {
@@ -579,6 +629,7 @@
     });
     $("refresh-btn").addEventListener("click", function () { refresh(true); });
     $("copy-feed-btn").addEventListener("click", function () {
+      gcTrack("rss/copy-url", "RSS Copy Feed URL");
       copyText(feedAbsoluteUrl()).then(function () { toast("RSS feed URL copied"); }, function () { toast(feedAbsoluteUrl()); });
     });
     $("sheet-close").addEventListener("click", closeSheet);

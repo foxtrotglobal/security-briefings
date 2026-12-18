@@ -166,4 +166,40 @@
   });
 })();
 </script>
+<script data-goatcounter="https://osint-briefings.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  function gcTrack(path, title){
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: path, title: title, event: true });
+      }
+    } catch (e) {}
+  }
+  function pdfName(href){
+    try { var p = new URL(href, location.href).pathname; return decodeURIComponent(p.substring(p.lastIndexOf('/') + 1)) || 'unknown.pdf'; }
+    catch (e) { return 'unknown.pdf'; }
+  }
+  var SHARE_PLATFORMS = ['x','facebook','linkedin','whatsapp','reddit','email','copy','native'];
+  var itemTitle = ((document.querySelector('meta[property="og:title"]') || {}).content || document.title).replace(/\s*\|\s*Security Briefings\s*$/, '');
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var sh = t.closest('[data-share-platform]');
+    if (sh) {
+      var platform = sh.getAttribute('data-share-platform');
+      if (SHARE_PLATFORMS.indexOf(platform) !== -1) {
+        var context = sh.getAttribute('data-share-context') || 'post';
+        gcTrack('share/' + platform + '/' + context, 'Share (' + platform + '): ' + itemTitle);
+      }
+    }
+    var pdf = t.closest('a[href]');
+    if (pdf && /\.pdf$/i.test(new URL(pdf.href, location.href).pathname)) {
+      var fn = pdfName(pdf.href);
+      gcTrack('pdf/' + fn, 'PDF Download: ' + fn);
+    }
+  }, true);
+})();
+</script>
 </body></html>
