@@ -69,3 +69,12 @@ figcaption{font-size:.85rem;color:var(--muted);margin-top:4px}
 .alerts .copybtn:hover{background:#e8eef8}
 .alerts.compact{padding:10px 16px;margin:24px 0 8px}
 .alerts .linkbtn{background:none;border:0;padding:0;color:var(--navy2);text-decoration:underline;cursor:pointer;font:inherit}
+
+/* Push alerts */
+.alerts .pushbtn{cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;border:0}
+.alerts .pushbtn.is-on{background:#1f7a3a}
+.alerts .pushbtn.is-on:hover{background:#268c45}
+.alerts .pushbtn.is-busy{opacity:.7}
+.alerts .push-note{border:1px solid #b9c6da;background:#fff;border-radius:6px;padding:8px 12px;color:var(--navy);font-size:.92rem}
+.alerts .push-note.is-ok{border-color:#35a85a;background:#eaf6ee}
+.alerts .actions .btn,.alerts .actions .pushbtn{margin:3px 4px 3px 0}

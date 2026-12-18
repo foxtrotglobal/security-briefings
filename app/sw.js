@@ -1,5 +1,5 @@
 /* OSINT Briefings app service worker */
-const VERSION = "osint-app-v4";
+const VERSION = "osint-app-v5";
 const SHELL = [
   "./",
   "./index.html",

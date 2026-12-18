@@ -27,9 +27,10 @@
 <section class="intro"><h1>Security Briefings</h1><p>OSINT threat, safety and travel briefings for the public. Every claim is sourced and labeled as fact, single-source, opinion or assessment.</p></section>
 <section class="alerts" id="alerts" aria-labelledby="alerts-title">
 <h2 id="alerts-title">Alerts &amp; Notifications</h2>
-<p>Get instant notifications when a new OSINT Situation Report is posted: subscribe to our RSS feed in Apple News, Feedly, Inoreader, NetNewsWire or any RSS reader.</p>
+<p>Get instant notifications when a new OSINT Situation Report is posted: tap <strong>Enable Alerts</strong> for push alerts on this device, or subscribe to our RSS feed in Apple News, Feedly, Inoreader, NetNewsWire or any RSS reader.</p>
 <p class="feedurl"><span class="small">Feed URL:</span> <a href="feed.xml" id="feed-url">https://foxtrotglobal.github.io/security-briefings/feed.xml</a></p>
-<p class="actions"><a class="btn" href="feed.xml" type="application/rss+xml">Subscribe via RSS</a> <button class="btn ghost copybtn" type="button" data-copy-feed>Copy Feed URL</button> <a class="btn" href="app/">Open RSS App</a></p>
+<p class="actions"><a class="btn" href="feed.xml" type="application/rss+xml">Subscribe via RSS</a> <button class="btn ghost copybtn" type="button" data-copy-feed>Copy Feed URL</button> <a class="btn" href="app/">Open RSS App</a> <button class="btn pushbtn" type="button" data-push-alerts aria-pressed="false"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.8 2H4.2L6 16Z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg><span data-push-label>Enable Alerts</span></button></p>
+<p class="push-note" data-push-note role="status" aria-live="polite" hidden></p>
 <p class="small">RSS is free and needs no account or email address. Your reader checks the feed and alerts you when a new report appears.</p>
 </section>
 <section class="posts">
@@ -101,6 +102,8 @@
   });
 })();
 </script>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script src="assets/push-alerts.js" defer></script>
 <script data-goatcounter="https://osint-briefings.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 <script>

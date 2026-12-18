@@ -174,3 +174,33 @@ main{padding-top:16px;padding-bottom:calc(32px + var(--safe-bottom))}
   .top-in{gap:8px}
 }
 @media (max-width: 380px){ .brand-sub{display:none} }
+
+/* Push alerts */
+.alerts-btn{width:auto;gap:6px;padding:0 11px;font:inherit;font-size:.8rem;font-weight:700;white-space:nowrap}
+.alerts-btn svg{flex:none}
+.alerts-btn.is-on{background:#1f7a3a;border-color:#35a85a;color:#fff}
+.alerts-btn.is-on:hover{background:#268c45}
+.alerts-btn.is-busy{opacity:.7}
+.push-note{border:1px solid #3b5f8f;background:#0e2d52;color:#e6eef9;border-radius:12px;padding:10px 12px;margin:0 0 14px;font-size:.86rem;line-height:1.4}
+.push-note.is-ok{border-color:#35a85a;background:rgba(31,122,58,.28)}
+@media (max-width:430px){
+  .top-actions .alerts-btn{width:auto;height:38px;padding:0 9px;font-size:.76rem}
+}
+@media (max-width:380px){
+  .alerts-btn-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .top-actions .alerts-btn{width:38px;padding:0}
+  .alerts-btn{position:relative}
+}
+/* Mobile alerts row: the header button becomes a bell icon on narrow screens */
+.alerts-row{display:none}
+@media (max-width:560px){
+  .top-actions .alerts-btn{width:38px;height:38px;padding:0;position:relative}
+  .alerts-btn .alerts-btn-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .alerts-row{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#0e2d52}
+  .alerts-row-btn{flex:none;display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:11px;border:1px solid #3b5f8f;background:#153861;color:#fff;font:inherit;font-size:.86rem;font-weight:800;cursor:pointer;white-space:nowrap}
+  .alerts-row-btn.is-on{background:#1f7a3a;border-color:#35a85a}
+  .alerts-row-btn.is-busy{opacity:.7}
+  .alerts-row-txt{min-width:0;font-size:.8rem;line-height:1.35;color:var(--muted)}
+}
+
+@media (max-width:560px){ .top-actions .alerts-btn{display:none} }
