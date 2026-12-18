@@ -106,22 +106,6 @@
       }
     } catch (e) {}
   }
-  // Same-tab navigation can cancel GoatCounter's image request, so send this one with keepalive fetch.
-  function gcTrackNav(path, title){
-    try {
-      var s = document.querySelector('script[data-goatcounter]');
-      if (!s || !window.fetch) { gcTrack(path, title); return true; }
-      var host = location.hostname;
-      if (host === 'localhost' || host === '127.0.0.1' || window !== window.parent) { gcTrack(path, title); return true; }
-      var q = '?p=' + encodeURIComponent(path) + '&t=' + encodeURIComponent(title) + '&e=true&s=' + window.screen.width + '&rnd=' + Math.random().toString(36).slice(2, 7);
-      var url = s.getAttribute('data-goatcounter') + q;
-      // sendBeacon (POST, same as count.js) survives the page being left; fall back to keepalive fetch.
-      var sent = false;
-      try { sent = !!(navigator.sendBeacon && navigator.sendBeacon(url)); } catch (e) {}
-      if (!sent) fetch(url, { keepalive: true, mode: 'no-cors', credentials: 'omit' }).catch(function(){});
-      return true;
-    } catch (e) { return false; }
-  }
   function pdfName(href){
     try { var p = new URL(href, location.href).pathname; return decodeURIComponent(p.substring(p.lastIndexOf('/') + 1)) || 'unknown.pdf'; }
     catch (e) { return 'unknown.pdf'; }
@@ -137,14 +121,12 @@
     if (t.closest('[data-copy-feed]')) gcTrack('rss/copy-url', 'RSS Copy Feed URL');
     var app = t.closest('a[href="app/"]');
     if (app) {
-      // Give the event a moment to leave before a same-tab navigation cancels it.
-      if (ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey && !app.target && gcTrackNav('app/open-from-home', 'Open RSS App from homepage')) {
-        ev.preventDefault();
-        var dest = app.href;
-        setTimeout(function(){ location.href = dest; }, 150);
-      } else if (ev.metaKey || ev.ctrlKey || ev.shiftKey || app.target) {
-        gcTrack('app/open-from-home', 'Open RSS App from homepage');
-      }
+      // Same-tab navigation can cancel an analytics request, so remember the click
+      // and let the app page send the event once it has loaded.
+      var sameTab = ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey && !app.target;
+      var stored = false;
+      if (sameTab) { try { sessionStorage.setItem('osintGcOpenApp', '1'); stored = true; } catch (e) {} }
+      if (!stored) gcTrack('app/open-from-home', 'Open RSS App from homepage');
     }
   }, true);
 })();

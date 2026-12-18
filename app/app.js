@@ -582,6 +582,20 @@
 
   /* ---------- Events ---------- */
   function bind() {
+    try {
+      if (sessionStorage.getItem("osintGcOpenApp") === "1") {
+        sessionStorage.removeItem("osintGcOpenApp");
+        // count.js loads async; wait briefly for it before sending.
+        var tries = 0;
+        (function sendOpen() {
+          if (window.goatcounter && typeof window.goatcounter.count === "function") {
+            gcTrack("app/open-from-home", "Open RSS App from homepage");
+          } else if (++tries < 40) {
+            setTimeout(sendOpen, 250);
+          }
+        })();
+      }
+    } catch (e) {}
     document.addEventListener("click", trackLinkClicks, true);
     $("feed").addEventListener("click", function (e) {
       var shr = e.target.closest("[data-share]");
