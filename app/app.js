@@ -136,6 +136,121 @@
     } catch (e) { return "Updated"; }
   }
 
+
+  /* ---------- Social sharing ---------- */
+  var APP_SHARE_URL = "https://foxtrotglobal.github.io/security-briefings/app/";
+  var APP_SHARE_TITLE = "OSINT Briefings — Situation reports, newest first";
+  var shareSvg = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="m8.3 10.7 7.4-4.3M8.3 13.3l7.4 4.3" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>';
+  var SHARE_ICONS = {
+    x: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 4h4.2l4.1 5.6L17.1 4H20l-6.3 7.3L20.3 20h-4.2l-4.5-6.1L6.4 20H3.5l6.7-7.8z" fill="currentColor"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.5 21v-7.2h2.5l.4-3h-2.9V8.9c0-.9.3-1.5 1.5-1.5h1.5V4.7c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z" fill="currentColor"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.5 9H3.8v11h2.7zM5.1 4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM20.2 13.6c0-3-1.6-4.8-4-4.8a3.4 3.4 0 0 0-3 1.6V9H10.5v11h2.7v-5.8c0-1.5.7-2.5 2-2.5s1.9.9 1.9 2.5V20h2.7z" fill="currentColor"/></svg>',
+    whatsapp: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.2 8.2c-.3 0-.7.1-.9.5-.3.4-.9 1-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4z" fill="currentColor"/></svg>',
+    reddit: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="13.5" r="7" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="9.4" cy="13.3" r="1.1" fill="currentColor"/><circle cx="14.6" cy="13.3" r="1.1" fill="currentColor"/><path d="M9.3 16.2c1.6 1.1 3.8 1.1 5.4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12.6 6.6 13.4 3.6l3 .7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.2" cy="4.6" r="1.2" fill="currentColor"/><circle cx="4.3" cy="12.3" r="1.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="19.7" cy="12.3" r="1.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>',
+    email: '<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    copy: '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+    native: shareSvg
+  };
+
+  function shareLinks(title, url) {
+    var t = encodeURIComponent(title);
+    var u = encodeURIComponent(url);
+    var tu = encodeURIComponent(title + " " + url);
+    return [
+      { id: "x", label: "X", href: "https://x.com/intent/tweet?text=" + t + "&url=" + u },
+      { id: "facebook", label: "Facebook", href: "https://www.facebook.com/sharer/sharer.php?u=" + u },
+      { id: "linkedin", label: "LinkedIn", href: "https://www.linkedin.com/sharing/share-offsite/?url=" + u },
+      { id: "whatsapp", label: "WhatsApp", href: "https://wa.me/?text=" + tu },
+      { id: "reddit", label: "Reddit", href: "https://www.reddit.com/submit?url=" + u + "&title=" + t },
+      { id: "email", label: "Email", href: "mailto:?subject=" + t + "&body=" + encodeURIComponent(title + "\n\n" + url) }
+    ];
+  }
+
+  function buildShareGrid(container, target) {
+    // target: { title, url, text, context: "report" | "app" }
+    container.textContent = "";
+    container.dataset.shareContext = target.context;
+    shareLinks(target.title, target.url).forEach(function (p) {
+      var a = el("a", "share-opt");
+      a.href = p.href;
+      if (p.id !== "email") { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+      a.dataset.sharePlatform = p.id;
+      a.dataset.shareContext = target.context;
+      a.setAttribute("aria-label", "Share " + (target.context === "app" ? "app" : "report") + " on " + p.label);
+      var ic = el("span", "so-ic"); ic.innerHTML = SHARE_ICONS[p.id]; ic.setAttribute("aria-hidden", "true");
+      a.appendChild(ic);
+      a.appendChild(el("span", "so-tx", p.label));
+      container.appendChild(a);
+    });
+    var copy = el("button", "share-opt");
+    copy.type = "button";
+    copy.dataset.sharePlatform = "copy";
+    copy.dataset.shareContext = target.context;
+    copy.dataset.shareUrl = target.url;
+    copy.setAttribute("aria-label", "Copy link");
+    var cic = el("span", "so-ic"); cic.innerHTML = SHARE_ICONS.copy; cic.setAttribute("aria-hidden", "true");
+    copy.appendChild(cic);
+    copy.appendChild(el("span", "so-tx", "Copy Link"));
+    container.appendChild(copy);
+
+    if (navigator.share) {
+      var more = el("button", "share-opt");
+      more.type = "button";
+      more.dataset.sharePlatform = "native";
+      more.dataset.shareContext = target.context;
+      more.dataset.shareUrl = target.url;
+      more.dataset.shareTitle = target.title;
+      more.setAttribute("aria-label", "More sharing options");
+      var mic = el("span", "so-ic"); mic.innerHTML = SHARE_ICONS.native; mic.setAttribute("aria-hidden", "true");
+      more.appendChild(mic);
+      more.appendChild(el("span", "so-tx", "More"));
+      container.appendChild(more);
+    }
+  }
+
+  function onShareGridClick(e) {
+    var copy = e.target.closest('[data-share-platform="copy"]');
+    if (copy) {
+      var url = copy.dataset.shareUrl;
+      var label = copy.querySelector(".so-tx");
+      copyText(url).then(function () {
+        toast(copy.dataset.shareContext === "app" ? "App link copied" : "Link copied");
+        copy.classList.add("copied"); label.textContent = "Copied!";
+        setTimeout(function () { copy.classList.remove("copied"); label.textContent = "Copy Link"; }, 2000);
+      }, function () { toast(url); });
+      return;
+    }
+    var more = e.target.closest('[data-share-platform="native"]');
+    if (more && navigator.share) {
+      navigator.share({ title: more.dataset.shareTitle, text: more.dataset.shareTitle, url: more.dataset.shareUrl }).catch(function () {});
+    }
+  }
+
+  var shareReturnFocus = null;
+  function openShareSheet(target, trigger) {
+    shareReturnFocus = trigger || document.activeElement;
+    $("share-sheet-title").textContent = target.context === "app" ? "Share this app" : "Share this report";
+    $("share-subject").textContent = target.title;
+    buildShareGrid($("share-grid"), target);
+    $("share-bg").hidden = false;
+    $("share-sheet").hidden = false;
+    document.body.style.overflow = "hidden";
+    $("share-close").focus();
+  }
+  function closeShareSheet() {
+    if ($("share-sheet").hidden) return;
+    $("share-sheet").hidden = true;
+    $("share-bg").hidden = true;
+    if ($("sheet").hidden) document.body.style.overflow = "";
+    if (shareReturnFocus && shareReturnFocus.focus && document.contains(shareReturnFocus)) {
+      try { shareReturnFocus.focus({ preventScroll: true }); } catch (e) {}
+    }
+    shareReturnFocus = null;
+  }
+  function reportTarget(it) {
+    return { title: it.title, url: it.link, context: "report" };
+  }
+
   /* ---------- Rendering ---------- */
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -177,6 +292,14 @@
     bm.setAttribute("aria-pressed", state.saved.has(it.id) ? "true" : "false");
     bm.dataset.bm = it.id;
     card.appendChild(bm);
+
+    var shr = el("button", "shr");
+    shr.type = "button";
+    shr.innerHTML = shareSvg;
+    shr.dataset.share = it.id;
+    shr.dataset.sharePlatform = "card";
+    shr.setAttribute("aria-label", "Share: " + it.title);
+    card.appendChild(shr);
 
     card.appendChild(el("span", "date", fmtDate(it.ts)));
     card.appendChild(el("h3", null, it.title));
@@ -314,6 +437,7 @@
     open.href = it.link;
     open.textContent = /\.pdf($|\?)/i.test(it.link) ? "Read Full Briefing (PDF)" : "Read Full Briefing";
     updateSheetSave();
+    buildShareGrid($("sheet-share-grid"), reportTarget(it));
     $("sheet-bg").hidden = false;
     $("sheet").hidden = false;
     document.body.style.overflow = "hidden";
@@ -410,6 +534,13 @@
   /* ---------- Events ---------- */
   function bind() {
     $("feed").addEventListener("click", function (e) {
+      var shr = e.target.closest("[data-share]");
+      if (shr) {
+        e.stopPropagation();
+        var sit = findItem(shr.dataset.share);
+        if (sit) openShareSheet(reportTarget(sit), shr);
+        return;
+      }
       var bm = e.target.closest("[data-bm]");
       if (bm) { e.stopPropagation(); toggleSave(bm.dataset.bm); return; }
       if (e.target.closest(".promo")) return;
@@ -452,17 +583,18 @@
     });
     $("sheet-close").addEventListener("click", closeSheet);
     $("sheet-bg").addEventListener("click", closeSheet);
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeSheet(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (!$("share-sheet").hidden) closeShareSheet(); else closeSheet(); } });
     $("sheet-save").addEventListener("click", function () { if (state.openId) toggleSave(state.openId); });
-    $("sheet-share").addEventListener("click", function () {
-      var it = findItem(state.openId);
-      if (!it) return;
-      if (navigator.share) {
-        navigator.share({ title: it.title, text: it.title, url: it.link }).catch(function () {});
-      } else {
-        copyText(it.link).then(function () { toast("Link copied"); }, function () { toast(it.link); });
-      }
+    $("sheet-share-grid").addEventListener("click", onShareGridClick);
+    $("share-grid").addEventListener("click", function (e) {
+      onShareGridClick(e);
+      if (e.target.closest('[data-share-platform="native"]')) closeShareSheet();
     });
+    $("share-app-btn").addEventListener("click", function () {
+      openShareSheet({ title: APP_SHARE_TITLE, url: APP_SHARE_URL, context: "app" }, this);
+    });
+    $("share-close").addEventListener("click", closeShareSheet);
+    $("share-bg").addEventListener("click", closeShareSheet);
     document.addEventListener("visibilitychange", function () {
       if (document.visibilityState === "visible") {
         var last = Number(lsGet(KEYS.updated)) || 0;

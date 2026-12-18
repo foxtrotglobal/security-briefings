@@ -47,6 +47,9 @@
       <button class="icon-btn" id="copy-feed-btn" type="button" aria-label="Copy RSS Feed URL" title="Copy RSS Feed URL">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 3h9a2 2 0 0 1 2 2v11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><rect x="4" y="7" width="12" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
       </button>
+      <button class="icon-btn" id="share-app-btn" type="button" aria-label="Share this app" title="Share this app" data-share-platform="app">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="m8.3 10.7 7.4-4.3M8.3 13.3l7.4 4.3" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+      </button>
     </div>
   </div>
 </header>
@@ -102,9 +105,25 @@
   <p class="sheet-summary" id="sheet-summary"></p>
   <div class="sheet-actions">
     <a class="cta primary" id="sheet-open" href="#" target="_blank" rel="noopener">Read Full Briefing</a>
-    <button type="button" class="cta ghost" id="sheet-share">Share</button>
     <button type="button" class="cta ghost" id="sheet-save" aria-pressed="false">Save</button>
   </div>
+  <div class="share-block">
+    <p class="share-label" id="sheet-share-label">Share this report</p>
+    <div class="share-grid" id="sheet-share-grid" role="group" aria-labelledby="sheet-share-label"></div>
+  </div>
+</section>
+
+<div class="sheet-bg share-bg" id="share-bg" hidden></div>
+<section class="sheet share-sheet" id="share-sheet" role="dialog" aria-modal="true" aria-labelledby="share-sheet-title" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-head">
+    <span class="share-kicker" id="share-sheet-title">Share</span>
+    <button type="button" class="icon-btn close" id="share-close" aria-label="Close share options">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <p class="share-subject" id="share-subject"></p>
+  <div class="share-grid" id="share-grid" role="group" aria-label="Share options"></div>
 </section>
 
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
