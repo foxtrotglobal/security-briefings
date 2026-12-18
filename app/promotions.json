@@ -1,0 +1,33 @@
+{
+  "inlineAfter": 2,
+  "featuredTitle": "Featured Apps",
+  "slots": [
+    {
+      "id": "stealthguard",
+      "badge": "FEATURED APP",
+      "title": "StealthGuard",
+      "tagline": "Sweep hotel rooms & rentals for hidden cameras, plus SOS and real-time personal security tools on iPhone.",
+      "icon": "../favicon-512.png?v=3",
+      "primaryCtaLabel": "Get on the App Store",
+      "primaryCtaUrl": "https://apps.apple.com/us/app/stealthguard/id6770179908",
+      "secondaryCtaLabel": "mystealthguard.com",
+      "secondaryCtaUrl": "https://mystealthguard.com",
+      "isPlaceholder": false,
+      "inline": true
+    },
+    {
+      "id": "slot-2",
+      "badge": "COMING SOON",
+      "title": "Featured App Slot #2 — Coming Soon",
+      "tagline": "Reserved for an upcoming app.",
+      "isPlaceholder": true
+    },
+    {
+      "id": "slot-3",
+      "badge": "COMING SOON",
+      "title": "Featured App Slot #3 — Coming Soon",
+      "tagline": "Reserved for an upcoming app.",
+      "isPlaceholder": true
+    }
+  ]
+}
