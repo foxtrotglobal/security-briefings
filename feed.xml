@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>OSINT Situation Reports</title>
+<link>https://foxtrotglobal.github.io/security-briefings/</link>
+<atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
+<description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
+<language>en-us</language>
+<lastBuildDate>Thu, 17 Dec 2026 23:56:25 -0600</lastBuildDate>
+<item>
+<title>OSINT Situation Report — U.S. Critical Infrastructure &amp; FBI Private-Sector Briefings (Dec 17, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/fbi-critical-infrastructure-dec-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/fbi-critical-infrastructure-dec-2026.html</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 -0600</pubDate>
+<description>On December 17, 2026, the FBI said its field offices across the U.S. met with private-sector partners &quot;last week&quot; to discuss persistent and evolving threats to critical infrastructure, &quot;from nation-state actors to SI-enabled threats.&quot; Sets out the FBI&#x27;s exact wording, how the FBI uses &quot;SI&quot; (Super Intelligence) in its own 2026 documents, the FBI&#x27;s December 5 IC3 guidance on SI-enabled cyber attacks, related context, what the announcement does not say, and reporting contacts.</description>
+</item>
+<item>
+<title>OSINT Situation Report — Holiday 2026 (Dec 16, 2026 – Jan 2, 2027) (Public Awareness Edition)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/holiday-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/holiday-2026.html</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 -0600</pubDate>
+<description>Public awareness briefing for Dec 20, 2026 to Jan 2, 2027, including Christmas, New Year&#x27;s Eve and New Year&#x27;s Day. No active DHS NTAS bulletin and no public official source naming a specific, credible plot against a U.S. holiday event, but officials say the lone-offender threat stays elevated. Explains the threat to ordinary families, including lone actors, vehicle ramming, Iran/Hezbollah-linked risk, ISIS holiday propaganda and holiday scams. Adds practical guidance: why it matters to you, &quot;head on a swivel&quot; awareness in crowds, behavior-based warning signs, and how to report something that feels wrong (911, the FBI, local police tip lines, IC3).</description>
+</item>
+<item>
+<title>Hidden Cameras in the Spaces You Don’t Own: A StealthGuard White Paper</title>
+<link>https://foxtrotglobal.github.io/security-briefings/pdf/StealthGuard_Hidden_Camera_White_Paper_Dec2026.pdf</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/pdf/StealthGuard_Hidden_Camera_White_Paper_Dec2026.pdf</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
+<description>A 14-page OSINT evaluation of Airbnb, Vrbo, Booking.com, hotels, dorm rooms, locker rooms and changing rooms: documented cases from 2008 to October 2026, verified statistics, platform policies, the legal landscape and 50 clickable sources. Free to download.</description>
+</item>
+<item>
+<title>Hidden Cameras in Airbnb and Vrbo Rentals: Documented Cases and a 60-Second Check-In Sweep</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/airbnb-vrbo-hidden-cameras-check-in-sweep.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/airbnb-vrbo-hidden-cameras-check-in-sweep.html</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
+<description>Real hidden-camera cases from Airbnb and Vrbo rentals, a 60-second check-in sweep, and how StealthGuard helps. Use promo code JMAC50.</description>
+</item>
+<item>
+<title>You Left the Room. Someone Came In: Hotel Room Privacy, Staff Access and What Travelers Can Do</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/you-left-the-room-someone-came-in-hotel-security.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/you-left-the-room-someone-came-in-hotel-security.html</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
+<description>Hotel and motel hidden-camera cases, from a Nashville peephole to 1,600 livestreamed guests, and how to watch your room with StealthGuard. Code JMAC50.</description>
+</item>
+<item>
+<title>Move-In Week: A Safety Playbook for Dorms, Shared Bathrooms and Gyms</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/move-in-week-dorm-gym-hidden-camera-safety.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/move-in-week-dorm-gym-hidden-camera-safety.html</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 -0600</pubDate>
+<description>Campus, gym and store hidden-camera cases (charges only where noted) and a move-in safety playbook with StealthGuard. Use promo code JMAC50.</description>
+</item>
+<item>
+<title>DEFCON Warning System Moves to Condition Blue (DEFCON 4): What It Means and What to Do</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/defcon-condition-blue-nov-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/defcon-condition-blue-nov-2026.html</guid>
+<pubDate>Sun, 29 Nov 2026 12:00:00 -0600</pubDate>
+<description>A private nuclear-threat monitor running since 1984 (not the military&#x27;s DEFCON) raised its level to Condition Blue on 27 Nov. We check each driver against OSINT: reported Iranian dirty-bomb planning, an AI threat video aimed at Amazon, Microsoft and SpaceX, real intrusions at the CIA/ODNI, FBI, FinCEN, Equinor and Air Force Cloud One (versus outages that were technical failures), the Hormuz blockade, the IAEA&#x27;s missing HEU picture, Medvedev&#x27;s nuclear arguments, and Russian missiles in Poland. Includes Microsoft 365 phishing and account-security steps.</description>
+</item>
+<item>
+<title>United States Threat Assessment: Thanksgiving 2026 (Nationwide)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/usa-thanksgiving-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/usa-thanksgiving-2026.html</guid>
+<pubDate>Mon, 23 Nov 2026 12:00:00 -0600</pubDate>
+<description>Thanksgiving week across the U.S. (24–30 Nov): no specific, credible threat to any holiday event, but a nationwide rating of ELEVATED. The most certain disruptions are weather and travel: a Thursday nor&#x27;easter, a wet West, and near-record crowds at airports. Also covers Iran, lone actors and vehicle ramming, drones, major parades and games, Black Friday, scams and protests, with a region-by-region rundown.</description>
+</item>
+</channel>
+</rss>

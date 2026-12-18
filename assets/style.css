@@ -58,3 +58,14 @@ figcaption{font-size:.85rem;color:var(--muted);margin-top:4px}
 .small{font-size:.88rem;color:var(--muted)}
 .card.feature{border-color:var(--navy);background:#f3f6fb}
 @media (max-width:600px){.cta{flex-direction:column}.cta img{width:72px}}
+
+
+/* Alerts & Notifications */
+.alerts{border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:8px;background:#f3f6fb;padding:14px 20px;margin:20px 0}
+.alerts h2{border:0;margin:4px 0 6px;padding:0;font-size:1.3rem}
+.alerts p{margin:6px 0}
+.alerts .feedurl{word-break:break-all;font-size:.92rem}
+.alerts .copybtn{cursor:pointer;font-family:inherit;background:#fff;color:var(--navy2);border:1px solid var(--navy2)}
+.alerts .copybtn:hover{background:#e8eef8}
+.alerts.compact{padding:10px 16px;margin:24px 0 8px}
+.alerts .linkbtn{background:none;border:0;padding:0;color:var(--navy2);text-decoration:underline;cursor:pointer;font:inherit}

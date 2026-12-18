@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OSINT Situation Report — U.S. Critical Infrastructure &amp; FBI Private-Sector Briefings (Dec 17, 2026) | Security Briefings</title>
 <meta name="description" content="OSINT Situation Report on the FBI's December 17, 2026 announcement that its field offices met with private-sector partners about persistent and evolving threats to U.S. critical infrastructure, from nation-state actors to SI-enabled threats.">
-<link rel="stylesheet" href="../assets/style.css"></head><body id="top">
+<link rel="stylesheet" href="../assets/style.css"><link rel="alternate" type="application/rss+xml" title="OSINT Situation Reports" href="../feed.xml"></head><body id="top">
 <header class="site"><div class="wrap"><a class="brand" href="../">Security Briefings</a><span class="tag">OSINT situational awareness</span></div></header>
 <main class="wrap article">
 <p class="crumb"><a href="../">All briefings</a></p>
@@ -109,4 +109,21 @@
 
 </article>
 <p class="actions"><a class="btn" href="../pdf/OSINT-Situation-Report-FBI-Critical-Infrastructure-Dec-2026.pdf" download>Download PDF</a> <a class="btn ghost" href="#top">Back to top</a></p>
-</main><footer class="site"><div class="wrap">OSINT briefings. UNCLASSIFIED // OSINT. Compiled from public reporting; not an official government product. Information changes quickly, so check local officials before acting.</div></footer></body></html>
+<aside class="alerts compact" aria-label="Alerts and Notifications">
+<p><strong>Alerts &amp; Notifications:</strong> get instant notifications when a new OSINT Situation Report is posted. <a href="../feed.xml" type="application/rss+xml">Subscribe via RSS</a> or <button class="linkbtn" type="button" data-copy-feed>Copy Feed URL</button>, then paste it into Apple News, Feedly, Inoreader, NetNewsWire or any RSS reader. <a href="../#alerts">More about alerts</a></p>
+</aside>
+</main><footer class="site"><div class="wrap">OSINT briefings. UNCLASSIFIED // OSINT. Compiled from public reporting; not an official government product. Information changes quickly, so check local officials before acting.</div></footer><script>
+(function(){
+  var url = "https://foxtrotglobal.github.io/security-briefings/feed.xml";
+  function done(btn, ok){ var t = btn.getAttribute('data-label'); btn.textContent = ok ? 'Copied!' : 'Copy failed'; setTimeout(function(){ btn.textContent = t; }, 2500); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var ok=false; try { ok = document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); return ok; }
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest ? ev.target.closest('[data-copy-feed]') : null;
+    if (!btn) return;
+    if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(url).then(function(){ done(btn, true); }, function(){ done(btn, fallback()); }); }
+    else { done(btn, fallback()); }
+  });
+})();
+</script>
+</body></html>
