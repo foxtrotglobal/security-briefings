@@ -6,7 +6,14 @@
 <atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
 <description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 23:56:25 -0600</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:05:00 +0000</lastBuildDate>
+<item>
+<title>OSINT Situation Report — U.S. Threat, Cyber &amp; Infrastructure Update (Dec 18, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-18-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-18-2026.html</guid>
+<pubDate>Fri, 18 Dec 2026 07:05:00 -0600</pubDate>
+<description>As of December 18, 2026, DHS NTAS shows no active advisory. Covers the Justice Department&#x27;s confirmed compromise of a legacy system in the NemesIIS exploit wave, CISA&#x27;s three new known exploited vulnerabilities and ICS advisories dated December 17, the FBI IC3 warning on North Korean TraderTraitor actors using a fake &quot;CITA Lab&quot; company, a sentencing for state-sponsored cyberattacks on oil and gas infrastructure, federal charges against four North Texas men and a Colorado sentencing, plus unverified and recycled claims and reporting contacts.</description>
+</item>
 <item>
 <title>OSINT Situation Report — U.S. Critical Infrastructure &amp; FBI Private-Sector Briefings (Dec 17, 2026)</title>
 <link>https://foxtrotglobal.github.io/security-briefings/posts/fbi-critical-infrastructure-dec-2026.html</link>
