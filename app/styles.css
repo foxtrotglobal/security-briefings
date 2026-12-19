@@ -96,7 +96,7 @@ main{padding-top:16px;padding-bottom:calc(32px + var(--safe-bottom))}
 /* Promo cards */
 .promo{display:flex;flex-direction:column;gap:12px;border-radius:var(--radius);padding:16px;border:1px solid #5a2330;background:linear-gradient(160deg,#2a1a3a 0%,#15294c 45%,#0f2a4e 100%)}
 .promo-head{display:flex;gap:14px;align-items:flex-start}
-.promo-icon{width:64px;height:64px;border-radius:16px;flex:none;display:block;background:var(--crimson)}
+.promo-icon{width:64px;height:64px;object-fit:contain;flex:none;display:block;background:transparent}
 .promo-body{min-width:0;flex:1}
 .promo .badge{display:inline-block;background:var(--crimson);color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.7px;padding:4px 10px;border-radius:999px;margin-bottom:6px}
 .promo h3{margin:0 0 6px;font-size:1.3rem;font-weight:800;line-height:1.2}
