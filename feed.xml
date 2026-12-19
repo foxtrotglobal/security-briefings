@@ -6,7 +6,14 @@
 <atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
 <description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:05:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:30:00 +0000</lastBuildDate>
+<item>
+<title>OSINT Situation Report — DOJ Superseding Indictment in Nvidia Server Diversion Case (Dec 18, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-nvidia-server-diversion-dec-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-nvidia-server-diversion-dec-2026.html</guid>
+<pubDate>Fri, 18 Dec 2026 21:30:00 -0600</pubDate>
+<description>On December 8, 2026, the Justice Department unsealed a superseding indictment, S2 26 Cr. 100 (ER), in the Southern District of New York charging Shuwei &quot;Sam&quot; Shao, Yih-Shyan &quot;Wally&quot; Liaw, and Ruei-Tsang &quot;Steven&quot; Chang with conspiring to divert high-performance servers integrating Nvidia technology to China, including on behalf of Singapore-based Megaspeed and customers alleged to have ties to the Chinese military. The earlier indictment alleged a scheme involving approximately $2.5 billion worth of servers. Covers the three conspiracy counts, each defendant&#x27;s status, what the indictment alleges, a timeline, responses from Supermicro, Nvidia, Megaspeed and Shao, and why it matters for export-control compliance. Allegations only; the defendants are presumed innocent.</description>
+</item>
 <item>
 <title>OSINT Situation Report — U.S. Threat, Cyber &amp; Infrastructure Update (Dec 18, 2026)</title>
 <link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-18-2026.html</link>

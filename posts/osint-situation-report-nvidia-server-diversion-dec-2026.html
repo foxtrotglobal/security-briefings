@@ -1,0 +1,243 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINT Situation Report — DOJ Superseding Indictment in Nvidia Server Diversion Case (Dec 18, 2026) | Security Briefings</title>
+<meta name="description" content="OSINT Situation Report on the superseding indictment unsealed December 8, 2026, in the Southern District of New York (S2 26 Cr. 100 (ER)), charging Shuwei &quot;Sam&quot; Shao, Yih-Shyan &quot;Wally&quot; Liaw, and Ruei-Tsang &quot;Steven&quot; Chang with conspiring to divert servers integrating Nvidia technology to China, including on behalf of Singapore-based Megaspeed and customers alleged to have ties to the Chinese military. Covers the charges, defendants, allegations, timeline, company responses, and why it matters. Allegations only; defendants are presumed innocent.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Security Briefings">
+<meta property="og:title" content="OSINT Situation Report — DOJ Superseding Indictment in Nvidia Server Diversion Case (Dec 18, 2026) | Security Briefings">
+<meta property="og:description" content="OSINT Situation Report on the superseding indictment unsealed December 8, 2026, in the Southern District of New York (S2 26 Cr. 100 (ER)), charging Shuwei &quot;Sam&quot; Shao, Yih-Shyan &quot;Wally&quot; Liaw, and Ruei-Tsang &quot;Steven&quot; Chang with conspiring to divert servers integrating Nvidia technology to China, including on behalf of Singapore-based Megaspeed and customers alleged to have ties to the Chinese military. Covers the charges, defendants, allegations, timeline, company responses, and why it matters. Allegations only; defendants are presumed innocent.">
+<meta property="og:url" content="https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-nvidia-server-diversion-dec-2026.html">
+<meta property="og:image" content="https://foxtrotglobal.github.io/security-briefings/favicon-512.png?v=3">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Security Briefings — OSINT Situational Awareness">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="OSINT Situation Report — DOJ Superseding Indictment in Nvidia Server Diversion Case (Dec 18, 2026) | Security Briefings">
+<meta name="twitter:description" content="OSINT Situation Report on the superseding indictment unsealed December 8, 2026, in the Southern District of New York (S2 26 Cr. 100 (ER)), charging Shuwei &quot;Sam&quot; Shao, Yih-Shyan &quot;Wally&quot; Liaw, and Ruei-Tsang &quot;Steven&quot; Chang with conspiring to divert servers integrating Nvidia technology to China, including on behalf of Singapore-based Megaspeed and customers alleged to have ties to the Chinese military. Covers the charges, defendants, allegations, timeline, company responses, and why it matters. Allegations only; defendants are presumed innocent.">
+<meta name="twitter:image" content="https://foxtrotglobal.github.io/security-briefings/favicon-512.png?v=3">
+<link rel="icon" href="../favicon.ico?v=3" sizes="any"><link rel="shortcut icon" href="../favicon.ico?v=3"><link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png?v=3"><link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png?v=3"><link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=3"><link rel="stylesheet" href="../assets/style.css"><link rel="alternate" type="application/rss+xml" title="OSINT Situation Reports" href="../feed.xml"></head><body id="top">
+<header class="site"><div class="wrap"><a class="brand" href="../"><img src="../apple-touch-icon.png?v=3" alt="OSINT" width="30" height="30" style="border-radius:7px;vertical-align:middle;margin-right:10px;display:inline-block">Security Briefings</a><span class="tag">OSINT situational awareness</span></div></header>
+<main class="wrap article">
+<p class="crumb"><a href="../">All briefings</a></p>
+<h1>OSINT Situation Report — DOJ Superseding Indictment in Nvidia Server Diversion Case (Dec 18, 2026)</h1>
+<div class="meta">
+<span class="badge" style="background:#1d4ed8">EXPORT CONTROLS &amp; NATIONAL SECURITY</span>
+<span>Published Friday 18 December 2026</span><span>OPEN SOURCE — PUBLIC RELEASE</span>
+</div>
+<p class="actions"><a class="btn" href="../pdf/OSINT-Situation-Report-Nvidia-Server-Diversion-Dec-2026.pdf" download>Download PDF</a> <a class="btn ghost" href="#sources">Jump to sources</a></p>
+<article><p class="update"><strong>EXPORT CONTROL &amp; NATIONAL SECURITY ENFORCEMENT UPDATE, 18 December 2026.</strong> On December 8, 2026, the U.S. Attorney's Office for the Southern District of New York announced the unsealing of a superseding indictment, <em>S2 26 Cr. 100 (ER)</em>, charging Shuwei "Sam" Shao, Yih-Shyan "Wally" Liaw, and Ruei-Tsang "Steven" Chang with conspiring to divert high-performance computer servers integrating Nvidia technology to China, including on behalf of Singapore-based Megaspeed International Pte. Ltd. and its customers, among them a technology conglomerate that prosecutors say has ties to the Chinese military. The earlier indictment in the case alleged a scheme to divert approximately $2.5 billion worth of servers. This report separates official court and Justice Department allegations, credible media reporting, and statements from the companies involved. <strong>The charges are allegations. The defendants are presumed innocent unless and until proven guilty.</strong></p>
+<p><strong>Date:</strong> Friday 18 December 2026 (as of 9:15 PM CT) | <strong>Classification:</strong> UNCLASSIFIED // OSINT<br />
+<strong>Coverage:</strong> U.S. export-control enforcement, alleged diversion of advanced AI computing hardware to China, and related company and government responses, drawing on official and media sources dated March 19, 2026 through December 10, 2026.<br />
+<strong>Prepared by:</strong> OSINT. Public open sources only. OPEN SOURCE — PUBLIC RELEASE.</p>
+<blockquote>
+<p><strong>How to read this report.</strong> This report is based entirely on publicly available information. It is an analytic product, not an official government rating. <strong>[CONFIRMED]</strong> means an official statement or official government document; where it describes conduct, that conduct is alleged in an indictment and has not been proven. <strong>[CREDIBLE MEDIA]</strong> means reporting by a credible news outlet. <strong>[UNVERIFIED]</strong> means a claim that could not be confirmed from an official or credible source. <strong>[ANALYSIS]</strong> means analytic judgment. Source numbers in [brackets] are clickable and jump to the Sources section. This report deliberately leaves out operational diversion methods beyond what the Justice Department has itself described publicly.</p>
+</blockquote>
+<blockquote>
+<p><strong>In this briefing:</strong> <a href="#summary">Bottom line</a> · <a href="#case">The case and the charges</a> · <a href="#defendants">The defendants</a> · <a href="#allegations">What the indictment alleges</a> · <a href="#timeline">Timeline</a> · <a href="#responses">Company and official responses</a> · <a href="#significance">Why it matters</a> · <a href="#report">Reporting contacts</a> · <a href="#sources">Sources</a></p>
+</blockquote>
+<hr />
+<h2 id="summary">1. Bottom Line</h2>
+<blockquote>
+<p><strong>Bottom line.</strong> Federal prosecutors in Manhattan have expanded an existing export-control case by adding a Chinese electronics executive, Shuwei "Sam" Shao, whom they allege financed and arranged server purchases for Singapore-based Megaspeed and customers in China. The Justice Department describes Megaspeed as a company that "purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China." The case is pending. One defendant is awaiting trial, and two are described by prosecutors as fugitives. Megaspeed and the server manufacturer are not charged.</p>
+</blockquote>
+<ul>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> The superseding indictment <em>S2 26 Cr. 100 (ER)</em> was unsealed on December 8, 2026, in the Southern District of New York before U.S. District Judge Edgardo Ramos <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> Shao, Liaw, and Chang are each charged with three conspiracy counts: violating the Export Controls Reform Act (maximum 20 years), smuggling goods from the United States (maximum 5 years), and defrauding the United States (maximum 5 years) <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> The Justice Department says Liaw, a U.S. citizen, is awaiting trial, while Chang (Taiwan) and Shao (China) remain fugitives <a class="cite" href="#src-1">[1]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> The indictment alleges Shao worked on behalf of Megaspeed and used his companies as a front to conceal that orders were for Megaspeed and customers in China, including a technology conglomerate with ties to the Chinese military <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>.</li>
+<li><span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> Supermicro, which media identify as the "U.S. Manufacturer" in the case, said on December 8, 2026, that it is not charged and was never a target, and that Megaspeed was blocked by its compliance process in February 2025 <a class="cite" href="#src-5">[5]</a><a class="cite" href="#src-4">[4]</a>.</li>
+</ul>
+
+<h2 id="case">2. The Case and the Charges</h2>
+<h3>2.1 Court and docket</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The case is captioned <em>United States v. Liaw, et al.</em>, in the U.S. District Court for the Southern District of New York, and is pending before U.S. District Judge Edgardo Ramos. The superseding indictment carries the number <em>S2 26 Cr. 100 (ER)</em> and is marked as a sealed superseding indictment on its face <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>.</p>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> Liaw and Chang were previously charged in March 2026, together with third-party broker Ting-Wei "Willy" Sun, in the same case, then captioned <em>26 Cr. 100 (ER)</em>. The superseding indictment names Liaw, Chang, and Shao as defendants <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a><a class="cite" href="#src-3">[3]</a>.</p>
+<h3>2.2 Charges and maximum penalties</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> Each of the three defendants is charged with <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>:</p>
+<ul>
+<li><strong>Count One:</strong> conspiracy to violate the Export Control Reform Act (50 U.S.C. §§ 4819(a) and 4819(b)), maximum sentence of 20 years in prison.</li>
+<li><strong>Count Two:</strong> conspiracy to smuggle goods from the United States (18 U.S.C. § 554, charged under 18 U.S.C. § 371), maximum sentence of 5 years in prison.</li>
+<li><strong>Count Three:</strong> conspiracy to defraud the United States (18 U.S.C. § 371), maximum sentence of 5 years in prison.</li>
+</ul>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The indictment also includes forfeiture allegations covering proceeds of the alleged offenses, and a substitute-assets provision. The Justice Department notes that maximum sentences are set by Congress and that any sentence is determined by a judge <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>.</p>
+<h3>2.3 The dollar figure</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The superseding indictment says Liaw, Chang, and Willy Sun "were charged with conspiring to divert approximately $2.5 billion worth of the U.S. Manufacturer's servers integrating Nvidia GPUs to China without a license to do so" <a class="cite" href="#src-2">[2]</a>. The March 19, 2026 Justice Department release said that between 2024 and 2025 a Southeast Asia-based company ("Company-1") purchased approximately $2.5 billion worth of servers from the manufacturer, and that between late April 2025 and mid-May 2025 alone at least approximately $510 million worth of the manufacturer's U.S.-assembled servers were diverted to China <a class="cite" href="#src-3">[3]</a>. The $2.5 billion figure is the value of servers purchased by Company-1; the $510 million figure is the amount prosecutors specifically alleged reached China in that three-week span.</p>
+
+<h2 id="defendants">3. The Defendants</h2>
+<ul>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>Shuwei "Sam" Shao, 52, of China.</strong> Added by the superseding indictment. The indictment alleges he worked on behalf of Megaspeed, primarily to finance its procurement of servers and coordinate their shipment to China, and that he serves as CEO and owner of a Chinese electronics company affiliated with Megaspeed and the Chinese military, which owns a controlling interest in another Chinese electronics company that makes components used in Chinese radar and missile systems <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>. <span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> Reuters reported on December 10, 2026, that Shao is chairman of Shanghai-listed Jiangsu Lettall Electronic, and that neither Lettall nor Megaspeed has been charged <a class="cite" href="#src-8">[8]</a>. The Justice Department says Shao remains a fugitive <a class="cite" href="#src-1">[1]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>Yih-Shyan "Wally" Liaw, 71, of Fremont, California, a U.S. citizen.</strong> Described by the Justice Department as a co-founder and former board member and Senior Vice President of Business Development of the publicly traded U.S.-based server manufacturer. He is awaiting trial <a class="cite" href="#src-1">[1]</a>. <span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> CNN reported that Liaw is a co-founder of Super Micro Computer, has pleaded not guilty, and is set to go on trial in May <a class="cite" href="#src-4">[4]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>Ruei-Tsang "Steven" Chang, 53, of Taiwan.</strong> Described as a former general manager in the manufacturer's Taiwan office. He remains a fugitive <a class="cite" href="#src-1">[1]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>Ting-Wei "Willy" Sun</strong>, described as a third-party broker and consultant, was charged in March 2026 and "has since pled guilty to having conspired to violate the U.S. export control laws" <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-3">[3]</a>. <span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> CNN reported that Sun pleaded guilty and is cooperating with law enforcement <a class="cite" href="#src-4">[4]</a>.</li>
+</ul>
+
+<h2 id="allegations">4. What the Superseding Indictment Alleges</h2>
+<p class="small">Everything in this section is an allegation from the indictment or the Justice Department's description of it. None of it has been proven in court.</p>
+<h3>4.1 Megaspeed and military-linked customers</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The indictment describes Megaspeed International Pte. Ltd. as "a Singapore-based company that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled technology to China." It says Megaspeed was registered in or about March 2023, and that in or about November 2023 it was acquired by a Singapore holding company <a class="cite" href="#src-2">[2]</a>.</p>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The indictment alleges that around that time Megaspeed told Nvidia it had secured a particular Chinese technology conglomerate ("Conglomerate-1") as an anchor customer, which resulted in Megaspeed obtaining preferred access to Nvidia systems as a cloud partner. A footnote states that in or about June 2026 the U.S. Department of War added Conglomerate-1 to its list of Chinese military companies, a designation the conglomerate has challenged in federal court <a class="cite" href="#src-2">[2]</a>. The indictment also names a second Chinese technology conglomerate ("Conglomerate-2") among customers to whom Shao allegedly sent servers <a class="cite" href="#src-2">[2]</a>.</p>
+<h3>4.2 How the orders were allegedly placed</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> According to the indictment and the Justice Department <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-2">[2]</a>:</p>
+<ul>
+<li>Shao and Liaw met in or about early January 2025, when Shao visited the manufacturer's office in California.</li>
+<li>On or about January 10, 2025, Liaw asked Willy Sun whether Megaspeed was already a direct customer. Sun replied that it was not, because Megaspeed could not pass the manufacturer's compliance processes. Liaw then asked Sun to use a company based in Japan to try to procure over 1,000 servers with Nvidia B200 and H200 GPUs for Shao, and specified that the servers would then be sold to Megaspeed.</li>
+<li>Liaw introduced Shao to an executive ("Individual-1") of a Southeast Asia-based company ("Company-1") and asked Company-1 to help Shao acquire servers for Megaspeed. At a meeting in Southeast Asia, Chang allegedly introduced Shao to Individual-1 as the "CEO of Megaspeed."</li>
+<li>Starting in approximately February 2025, Shao allegedly began placing orders through Company-1. The purchase orders "falsely listed Company-1 as the end user," while Shao was sending the servers to China after they arrived in Southeast Asia.</li>
+<li>In or about late February 2025, the manufacturer placed a compliance hold on dealings with Megaspeed. The indictment alleges that despite the hold, Liaw continued working with Shao to procure servers for Megaspeed and its customers in China.</li>
+<li>In or about June 2025, Nvidia placed Megaspeed on a no-sell list.</li>
+</ul>
+<h3>4.3 Messages cited in the indictment</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The indictment quotes text messages between Liaw and Shao, noting that many were in Chinese and are described from draft translations <a class="cite" href="#src-2">[2]</a>:</p>
+<ul>
+<li>On or about April 1, 2025, Liaw texted Shao: "Thank you so much 🙏 for bringing big business!" He asked Shao to speed up testing of the B200s and H200s that Company-1 had on hand, writing that "shipping will be harder in May," which the indictment describes as a reference to anticipated U.S. restrictions.</li>
+<li>On or about April 22, 2025, Liaw told Willy Sun to instruct Individual-1 to order 1,000 servers with Nvidia B200 GPUs that "should be given to Mr. Sam," and specified the servers were for Shao's customer, Conglomerate-1.</li>
+<li>On or about May 3, 2025, Liaw urged Shao to push Individual-1 to speed up, writing that otherwise "these 625 units are in real danger."</li>
+<li>On or about July 26, 2025, Liaw told Shao the manufacturer was starting to accept purchase orders for servers with Nvidia B300 GPUs (identified in the indictment as Blackwell Ultra) and asked, "Boss, can you quickly order 256 servers?" He advised Shao on which companies to use for orders purportedly destined for countries in Southeast Asia, which the indictment says were in fact intended for diversion to China.</li>
+<li>On or about August 15, 2025, Shao wrote that he was applying for two B300 units to test; Liaw asked which company he would buy through, noting "One unit is roughly US $5M!"</li>
+<li>On or about October 13, 2025, Liaw sent Shao a screenshot of an article titled "A Mystery C.E.O. and Billions in Sales: Is China Buying Banned Nvidia Chips?" Shao responded with a sobbing emoji.</li>
+</ul>
+<h3>4.4 Concealment described in the earlier charges</h3>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The March 2026 indictment alleged that servers were often assembled in the United States, shipped to the manufacturer's facilities in Taiwan, then delivered to Company-1 elsewhere in Southeast Asia, which repackaged them into unmarked boxes before shipment to China. It also alleged that "dummy" servers, non-working physical replicas, were staged for inspections, including an August 2025 audit by the manufacturer and a later Commerce Department inspection, and that labels and serial-number stickers were removed and reattached using a hair dryer <a class="cite" href="#src-3">[3]</a>. The superseding indictment repeats that dummy servers were staged where the manufacturer was told servers would be stored, when the actual servers had already been shipped to China <a class="cite" href="#src-2">[2]</a>. The March release said that at no point did the defendants or the manufacturer have a Commerce Department license to export or reexport the servers to China <a class="cite" href="#src-3">[3]</a>.</p>
+
+<h2 id="timeline">5. Timeline</h2>
+<ul>
+<li><strong>In or about 2024:</strong> The alleged conspiracy begins, according to the superseding indictment <a class="cite" href="#src-2">[2]</a>.</li>
+<li><strong>Early January 2025:</strong> Shao visits the manufacturer's California office and meets Liaw <a class="cite" href="#src-2">[2]</a>.</li>
+<li><strong>On or about January 10, 2025:</strong> Liaw asks a broker to pursue over 1,000 servers with B200 and H200 GPUs for Shao, to be sold on to Megaspeed <a class="cite" href="#src-2">[2]</a>.</li>
+<li><strong>In or about February 2025:</strong> The manufacturer places a compliance hold on Megaspeed and never onboards it as a customer <a class="cite" href="#src-2">[2]</a>.</li>
+<li><strong>Late April to mid-May 2025:</strong> At least approximately $510 million worth of U.S.-assembled servers allegedly diverted to China <a class="cite" href="#src-3">[3]</a>.</li>
+<li><strong>In or about June 2025:</strong> Nvidia places Megaspeed on a no-sell list <a class="cite" href="#src-2">[2]</a>.</li>
+<li><strong>March 19, 2026:</strong> Indictment unsealed charging Liaw, Chang, and Sun; Liaw and Sun arrested <a class="cite" href="#src-3">[3]</a>.</li>
+<li><strong>December 8, 2026:</strong> Superseding indictment adding Shao unsealed; Supermicro issues a statement <a class="cite" href="#src-1">[1]</a><a class="cite" href="#src-5">[5]</a>.</li>
+<li><strong>December 9–10, 2026:</strong> Megaspeed and Shao respond publicly, as reported by Reuters <a class="cite" href="#src-8">[8]</a>.</li>
+</ul>
+
+<h2 id="responses">6. Company and Official Responses</h2>
+<ul>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>Supermicro (December 8, 2026):</strong> "Megaspeed could not pass Supermicro's compliance process. Megaspeed was, in fact, blocked by Supermicro in February 2025 and was never a customer or end user of Supermicro." The company called the defendants "three rogue individuals," said they no longer have any relationship with the company, and said "Supermicro is not charged with any wrongdoing and has never been a target of this investigation" <a class="cite" href="#src-5">[5]</a>.</li>
+<li><span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> <strong>Nvidia:</strong> "We are cooperating with the U.S. government and law enforcement to aid its work on this matter" (reported by CNN and CNBC, December 8, 2026) <a class="cite" href="#src-4">[4]</a><a class="cite" href="#src-6">[6]</a>.</li>
+<li><span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> <strong>Megaspeed (December 9, 2026):</strong> Reuters reported that Megaspeed said Shao had never been its employee and had not been authorized to act on its behalf, and that it was investigating and cooperating with U.S. authorities <a class="cite" href="#src-8">[8]</a>.</li>
+<li><span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> <strong>Shao (December 10, 2026):</strong> Reuters reported that Shao said Lettall and its overseas subsidiaries "have always operated legally and complied with applicable laws," that "the company is operating normally," and that he might take legal action to protect his rights <a class="cite" href="#src-8">[8]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>U.S. officials (December 8, 2026):</strong> U.S. Attorney Jamie McDonald said the alleged diversion schemes "pose a significant threat to our national security." Commerce Secretary Howard Lutnick said the Bureau of Industry and Security's investigation of Megaspeed and others led to the charges. The FBI's Counterintelligence and Espionage Division said the case "demonstrates the lengths to which the Chinese government will go in its pursuit of cutting-edge American technology" <a class="cite" href="#src-1">[1]</a>.</li>
+<li><span class="badge" style="background:#14532d">CONFIRMED</span> <strong>Congress:</strong> On December 8, 2026, House Select Committee on China Chairman John Moolenaar said the charges are "a reminder that American tech companies must do better than NVIDIA when it comes to due diligence and verifying the identities of their customers" <a class="cite" href="#src-7">[7]</a>.</li>
+<li><span class="badge" style="background:#1e3a8a">CREDIBLE MEDIA</span> <strong>China:</strong> CNN reported that on December 9, 2026, China's Foreign Ministry spokesperson Mao Ning said she was "not familiar with the situation" <a class="cite" href="#src-4">[4]</a>.</li>
+</ul>
+<p class="small">Megaspeed is not charged in the superseding indictment. No defendant has been convicted of the charges in the superseding indictment.</p>
+
+<h2 id="significance">7. Why It Matters</h2>
+<p><span class="badge" style="background:#14532d">CONFIRMED</span> The Justice Department states that the Commerce Department has placed license requirements on exports and reexports to China and Hong Kong of advanced computing items that could make a significant contribution to military potential, including technology developed by Nvidia and integrated into servers manufactured by U.S. companies <a class="cite" href="#src-1">[1]</a>. The March 2026 release said those regulations "reflect a formal determination that the computing capabilities in advanced artificial intelligence accelerator hardware are of sufficient strategic significance that their transfer to China poses an unacceptable risk to national security" <a class="cite" href="#src-3">[3]</a>.</p>
+<p><span class="badge" style="background:#4c1d95">ANALYSIS</span> For companies that sell, distribute, or host advanced computing hardware, the allegations highlight recurring compliance risks: customers that fail internal screening, orders routed through intermediaries in third countries, end-user statements that do not match the real buyer, and physical audits that can be deceived. The case also shows prosecutors tying server diversion to customers alleged to have military links, which raises the stakes for know-your-customer checks across the supply chain. These are observations drawn from the public allegations, not findings of fault against any company.</p>
+
+<h2 id="report">8. Reporting Contacts</h2>
+<blockquote>
+<p><strong>Emergency, or something happening now:</strong> call <strong>911</strong>.</p>
+<p><strong>Tips about a federal crime, including suspected export-control violations:</strong> the FBI, online at <a href="https://tips.fbi.gov" target="_blank" rel="noopener">tips.fbi.gov</a> or by phone at <strong>1-800-CALL-FBI (1-800-225-5324)</strong>.</p>
+<p><strong>Export administration and enforcement information:</strong> the Commerce Department's Bureau of Industry and Security at <a href="https://www.bis.gov" target="_blank" rel="noopener">bis.gov</a>.</p>
+<p><strong>Cyber incidents and online crime:</strong> the FBI's Internet Crime Complaint Center at <a href="https://www.ic3.gov" target="_blank" rel="noopener">ic3.gov</a>.</p>
+</blockquote>
+
+<h2 id="sources">9. Sources</h2>
+<ol>
+<li><span class="anchor" id="src-1"></span>U.S. Attorney's Office, Southern District of New York: "Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China," December 8, 2026 — <a href="https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china" rel="noopener" target="_blank">https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china</a></li>
+<li><span class="anchor" id="src-2"></span>Superseding Indictment, <em>United States v. Liaw, Chang, and Shao</em>, S2 26 Cr. 100 (ER), S.D.N.Y., unsealed December 8, 2026 (attachment to the SDNY release) — <a href="https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china" rel="noopener" target="_blank">justice.gov/usao-sdny (superseding indictment PDF)</a></li>
+<li><span class="anchor" id="src-3"></span>U.S. Attorney's Office, Southern District of New York: "Three Charged With Conspiring To Unlawfully Divert U.S. Artificial Intelligence Technology To China," March 19, 2026 — <a href="https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china" rel="noopener" target="_blank">https://www.justice.gov/usao-sdny/pr/three-charged-conspiring-unlawfully-divert-us-artificial-intelligence-technology-china</a></li>
+<li><span class="anchor" id="src-4"></span>CNN: "Executive 'worked on behalf' of Megaspeed to funnel servers with Nvidia chips to China, indictment says," December 8, 2026, updated December 9, 2026 — <a href="https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment" rel="noopener" target="_blank">https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment</a></li>
+<li><span class="anchor" id="src-5"></span>Supermicro: "Supermicro Issues Statement on US Department of Justice Superseding Indictment," December 8, 2026 — <a href="https://www.supermicro.com/en/pressreleases/supermicro-issues-statement-us-department-justice-superseding-indictment" rel="noopener" target="_blank">https://www.supermicro.com/en/pressreleases/supermicro-issues-statement-us-department-justice-superseding-indictment</a></li>
+<li><span class="anchor" id="src-6"></span>CNBC: "Chinese CEO charged with conspiracy to divert Nvidia tech to China," December 8, 2026 — <a href="https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html" rel="noopener" target="_blank">https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html</a></li>
+<li><span class="anchor" id="src-7"></span>House Select Committee on the CCP: "Moolenaar: Chip Smuggling Indictments Help Protect Our Country," December 8, 2026 — <a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-chip-smuggling-indictments-help-protect-our-country" rel="noopener" target="_blank">https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-chip-smuggling-indictments-help-protect-our-country</a></li>
+<li><span class="anchor" id="src-8"></span>Reuters (Eduardo Baptista): "Chinese executive charged in US Nvidia chip case says company operating normally," December 10, 2026 — <a href="https://www.reuters.com/technology/chinese-executive-charged-us-nvidia-chip-case-says-company-operating-normally-2026-12-10/" rel="noopener" target="_blank">https://www.reuters.com/technology/chinese-executive-charged-us-nvidia-chip-case-says-company-operating-normally-2026-12-10/</a></li>
+</ol>
+<h3>9.1 Confidence and limitations</h3>
+<ul>
+<li>This report uses public open sources only. It is not an official government product.</li>
+<li>An indictment contains allegations only. All defendants are presumed innocent unless and until proven guilty.</li>
+<li>The Justice Department refers to the server maker as the "U.S. Manufacturer" and does not name it; media reports and Supermicro's own statement identify Supermicro.</li>
+<li>Companies and people the indictment leaves anonymous (Company-1, Individual-1, Conglomerate-1, Conglomerate-2, Owner-1) are not identified in this report.</li>
+<li>Case status is as stated by the Justice Department on December 8, 2026, and may have changed since.</li>
+</ul>
+<p>OPEN SOURCE — PUBLIC RELEASE. Prepared by OSINT from publicly available information as of December 18, 2026. Verify critical details with official sources before making operational decisions. Emergencies: call 911.</p>
+
+</article>
+
+<p class="actions"><a class="btn" href="../pdf/OSINT-Situation-Report-Nvidia-Server-Diversion-Dec-2026.pdf" download>Download PDF</a> <a class="btn ghost" href="#top">Back to top</a></p>
+<style>
+.sharebar{border:1px solid var(--line);border-left:6px solid var(--red);border-radius:8px;background:#fff;padding:12px 16px;margin:24px 0 12px}
+.sharebar-title{margin:0 0 8px;font-weight:800;color:var(--navy);font-size:1rem}
+.sharebar-links{display:flex;flex-wrap:wrap;gap:8px}
+.sharebar .shb{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid #c9d3e0;background:#f3f6fb;color:var(--navy);font:inherit;font-size:.88rem;font-weight:700;line-height:1;text-decoration:none;cursor:pointer}
+.sharebar .shb:hover{background:#e8eef8;border-color:var(--navy2)}
+.sharebar .shb svg{flex:none}
+.sharebar .shb.copied{background:#e6f4ea;border-color:#1f7a3a;color:#1f7a3a}
+.sharebar + .alerts.compact{margin-top:12px}
+</style>
+<aside class="sharebar" aria-label="Share this Situation Report">
+<p class="sharebar-title">Share this Situation Report</p>
+<div class="sharebar-links"><a class="shb" href="https://x.com/intent/tweet?text=OSINT%20Situation%20Report%20%E2%80%94%20DOJ%20Superseding%20Indictment%20in%20Nvidia%20Server%20Diversion%20Case%20(Dec%2018%2C%202026)&amp;url=https%3A%2F%2Ffoxtrotglobal.github.io%2Fsecurity-briefings%2Fposts%2Fosint-situation-report-nvidia-server-diversion-dec-2026.html" target="_blank" rel="noopener noreferrer" data-share-context="post" data-share-platform="x" aria-label="Share on X"><span>X</span></a><a class="shb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ffoxtrotglobal.github.io%2Fsecurity-briefings%2Fposts%2Fosint-situation-report-nvidia-server-diversion-dec-2026.html" target="_blank" rel="noopener noreferrer" data-share-context="post" data-share-platform="facebook" aria-label="Share on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M13.5 21v-7.2h2.5l.4-3h-2.9V8.9c0-.9.3-1.5 1.5-1.5h1.5V4.7c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z" fill="currentColor"/></svg><span>Facebook</span></a><a class="shb" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Ffoxtrotglobal.github.io%2Fsecurity-briefings%2Fposts%2Fosint-situation-report-nvidia-server-diversion-dec-2026.html" target="_blank" rel="noopener noreferrer" data-share-context="post" data-share-platform="linkedin" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6.5 9H3.8v11h2.7zM5.1 4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM20.2 13.6c0-3-1.6-4.8-4-4.8a3.4 3.4 0 0 0-3 1.6V9H10.5v11h2.7v-5.8c0-1.5.7-2.5 2-2.5s1.9.9 1.9 2.5V20h2.7z" fill="currentColor"/></svg><span>LinkedIn</span></a><a class="shb" href="https://wa.me/?text=OSINT%20Situation%20Report%20%E2%80%94%20DOJ%20Superseding%20Indictment%20in%20Nvidia%20Server%20Diversion%20Case%20(Dec%2018%2C%202026)%20https%3A%2F%2Ffoxtrotglobal.github.io%2Fsecurity-briefings%2Fposts%2Fosint-situation-report-nvidia-server-diversion-dec-2026.html" target="_blank" rel="noopener noreferrer" data-share-context="post" data-share-platform="whatsapp" aria-label="Share on WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.2 8.2c-.3 0-.7.1-.9.5-.3.4-.9 1-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.9 4.5 3.9 2.2.9 2.7.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4z" fill="currentColor"/></svg><span>WhatsApp</span></a><a class="shb" href="https://www.reddit.com/submit?url=https%3A%2F%2Ffoxtrotglobal.github.io%2Fsecurity-briefings%2Fposts%2Fosint-situation-report-nvidia-server-diversion-dec-2026.html&amp;title=OSINT%20Situation%20Report%20%E2%80%94%20DOJ%20Superseding%20Indictment%20in%20Nvidia%20Server%20Diversion%20Case%20(Dec%2018%2C%202026)" target="_blank" rel="noopener noreferrer" data-share-context="post" data-share-platform="reddit" aria-label="Share on Reddit"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="13.5" r="7" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="9.4" cy="13.3" r="1.1" fill="currentColor"/><circle cx="14.6" cy="13.3" r="1.1" fill="currentColor"/><path d="M9.3 16.2c1.6 1.1 3.8 1.1 5.4 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12.6 6.6 13.4 3.6l3 .7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.2" cy="4.6" r="1.2" fill="currentColor"/></svg><span>Reddit</span></a><a class="shb" href="mailto:?subject=OSINT%20Situation%20Report%20%E2%80%94%20DOJ%20Superseding%20Indictment%20in%20Nvidia%20Server%20Diversion%20Case%20(Dec%2018%2C%202026)&amp;body=OSINT%20Situation%20Report%20%E2%80%94%20DOJ%20Superseding%20Indictment%20in%20Nvidia%20Server%20Diversion%20Case%20(Dec%2018%2C%202026)%0A%0Ahttps%3A%2F%2Ffoxtrotglobal.github.io%2Fsecurity-briefings%2Fposts%2Fosint-situation-report-nvidia-server-diversion-dec-2026.html" data-share-context="post" data-share-platform="email" aria-label="Share on Email"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Email</span></a><button class="shb" type="button" data-share-context="post" data-share-platform="copy" data-copy-link="https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-nvidia-server-diversion-dec-2026.html" aria-label="Copy link"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="shb-tx">Copy Link</span></button></div>
+</aside>
+<aside class="alerts compact" aria-label="Alerts and Notifications">
+<p><strong>Alerts &amp; Notifications:</strong> get instant notifications when a new OSINT Situation Report is posted. <a href="../feed.xml" type="application/rss+xml">Subscribe via RSS</a> or <button class="linkbtn" type="button" data-copy-feed>Copy Feed URL</button>, then paste it into Apple News, Feedly, Inoreader, NetNewsWire or any RSS reader. <a href="../#alerts">More about alerts</a></p>
+</aside>
+</main><footer class="site"><div class="wrap">OSINT briefings. UNCLASSIFIED // OSINT. Compiled from public reporting; not an official government product. Information changes quickly, so check local officials before acting.</div></footer><script>
+(function(){
+  var url = "https://foxtrotglobal.github.io/security-briefings/feed.xml";
+  function done(btn, ok){ var t = btn.getAttribute('data-label'); btn.textContent = ok ? 'Copied!' : 'Copy failed'; setTimeout(function(){ btn.textContent = t; }, 2500); }
+  function fallback(){ var ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var ok=false; try { ok = document.execCommand('copy'); } catch(e){} document.body.removeChild(ta); return ok; }
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest ? ev.target.closest('[data-copy-feed]') : null;
+    if (!btn) return;
+    if (!btn.getAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(url).then(function(){ done(btn, true); }, function(){ done(btn, fallback()); }); }
+    else { done(btn, fallback()); }
+  });
+})();
+</script>
+<script>
+(function(){
+  function fallback(u){ var ta=document.createElement('textarea'); ta.value=u; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var ok=false; try{ ok=document.execCommand('copy'); }catch(e){} document.body.removeChild(ta); return ok; }
+  function done(btn, ok){ var s=btn.querySelector('.shb-tx'); var t=s.textContent; s.textContent = ok ? 'Copied!' : 'Copy failed'; btn.classList.toggle('copied', ok); setTimeout(function(){ s.textContent=t; btn.classList.remove('copied'); }, 2200); }
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest ? ev.target.closest('[data-copy-link]') : null;
+    if(!btn) return;
+    var u = btn.getAttribute('data-copy-link');
+    if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(u).then(function(){ done(btn,true); }, function(){ done(btn, fallback(u)); }); }
+    else { done(btn, fallback(u)); }
+  });
+})();
+</script>
+<script data-goatcounter="https://osint-briefings.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  function gcTrack(path, title){
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({ path: path, title: title, event: true });
+      }
+    } catch (e) {}
+  }
+  function pdfName(href){
+    try { var p = new URL(href, location.href).pathname; return decodeURIComponent(p.substring(p.lastIndexOf('/') + 1)) || 'unknown.pdf'; }
+    catch (e) { return 'unknown.pdf'; }
+  }
+  var SHARE_PLATFORMS = ['x','facebook','linkedin','whatsapp','reddit','email','copy','native'];
+  var itemTitle = ((document.querySelector('meta[property="og:title"]') || {}).content || document.title).replace(/\s*\|\s*Security Briefings\s*$/, '');
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var sh = t.closest('[data-share-platform]');
+    if (sh) {
+      var platform = sh.getAttribute('data-share-platform');
+      if (SHARE_PLATFORMS.indexOf(platform) !== -1) {
+        var context = sh.getAttribute('data-share-context') || 'post';
+        gcTrack('share/' + platform + '/' + context, 'Share (' + platform + '): ' + itemTitle);
+      }
+    }
+    var pdf = t.closest('a[href]');
+    if (pdf && /\.pdf$/i.test(new URL(pdf.href, location.href).pathname)) {
+      var fn = pdfName(pdf.href);
+      gcTrack('pdf/' + fn, 'PDF Download: ' + fn);
+    }
+  }, true);
+})();
+</script>
+</body></html>
