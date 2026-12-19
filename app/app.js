@@ -575,6 +575,7 @@
   }
   function setupTip() {
     var tip = $("install-tip");
+    if (!tip) return;
     if (isStandalone() || lsGet(KEYS.tip) === "1") { tip.hidden = true; return; }
     tip.hidden = false;
     $("tip-dismiss").addEventListener("click", function () { tip.hidden = true; lsSet(KEYS.tip, "1"); });

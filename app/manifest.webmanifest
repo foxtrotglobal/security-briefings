@@ -10,19 +10,19 @@
   "background_color": "#0b2545",
   "icons": [
     {
-      "src": "../apple-touch-icon.png?v=4",
+      "src": "../apple-touch-icon.png?v=5",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "../favicon-512.png?v=4",
+      "src": "../favicon-512.png?v=5",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "../favicon-512.png?v=4",
+      "src": "../favicon-512.png?v=5",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

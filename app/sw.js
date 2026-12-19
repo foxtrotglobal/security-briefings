@@ -1,14 +1,14 @@
 /* OSINT Briefings app service worker */
-const VERSION = "osint-app-v6";
+const VERSION = "osint-app-v7";
 const SHELL = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest",
-  "../apple-touch-icon.png?v=4",
-  "../favicon-512.png?v=4",
-  "../favicon.ico?v=4"
+  "../apple-touch-icon.png?v=5",
+  "../favicon-512.png?v=5",
+  "../favicon.ico?v=5"
 ];
 
 self.addEventListener("install", (event) => {
