@@ -6,7 +6,14 @@
 <atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
 <description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 03:30:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 14:45:00 +0000</lastBuildDate>
+<item>
+<title>OSINT Situation Report — U.S. Threat, Cyber &amp; Holiday Security Update (Dec 19, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-19-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-19-2026.html</guid>
+<pubDate>Sat, 19 Dec 2026 08:45:00 -0600</pubDate>
+<description>As of December 19, 2026, DHS NTAS shows no active advisory. Covers CNN&#x27;s December 18 report that intelligence indicated Iran was developing plans that could potentially target senior U.S. officials in Washington, D.C., MEMRI&#x27;s report on an ISIS newsletter editorial urging lone-actor attacks during the Christmas season, cases announced December 18 involving threats against Jewish communities, Black residents and houses of worship in West Virginia, Florida and California, Plano police&#x27;s finding on a December 14 mosque vandalism, the State Department taking systems offline during a cyber incident investigation, CISA&#x27;s 10 new known exploited vulnerabilities, regional notes, and reporting contacts.</description>
+</item>
 <item>
 <title>OSINT Situation Report — DOJ Superseding Indictment in Nvidia Server Diversion Case (Dec 18, 2026)</title>
 <link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-nvidia-server-diversion-dec-2026.html</link>
