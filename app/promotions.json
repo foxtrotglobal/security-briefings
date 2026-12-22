@@ -16,11 +16,15 @@
       "inline": true
     },
     {
-      "id": "slot-2",
-      "badge": "COMING SOON",
-      "title": "Featured App Slot #2 — Coming Soon",
-      "tagline": "Reserved for an upcoming app.",
-      "isPlaceholder": true
+      "id": "sitrp",
+      "badge": "FEATURED APP",
+      "title": "SiTRP",
+      "tagline": "Private, end-to-end encrypted messages, calls, live location sharing and one-tap SOS for the people you trust most.",
+      "icon": "../img/sitrp-icon.png",
+      "primaryCtaLabel": "Get on the App Store",
+      "primaryCtaUrl": "https://apps.apple.com/us/app/sitrp/id6848905964",
+      "isPlaceholder": false,
+      "inline": false
     },
     {
       "id": "slot-3",
