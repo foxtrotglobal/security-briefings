@@ -6,7 +6,14 @@
 <atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
 <description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:45:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 15:00:00 +0000</lastBuildDate>
+<item>
+<title>OSINT Situation Report — Holiday Threat Sweep (Dec 22, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-22-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-22-2026.html</guid>
+<pubDate>Tue, 22 Dec 2026 08:45:00 -0600</pubDate>
+<description>As of December 22, 2026, DHS NTAS shows no current advisories. Covers CBS Texas&#x27;s December 21 report that the North Texas Islamic Council said it had received five credible threats across North Texas, including threats against mosques in Fort Worth and West Dallas and vandalism in Plano; regional notes for Houston and Cheyenne; the U.S. Postal Service&#x27;s confirmation of an active cyber incident after unverified extortion claims by a group calling itself &quot;The Cabal&quot;; the Justice Department&#x27;s indictment and arrest of a Largo, Florida man charged with interstate threats and cyberstalking, including a September 2026 threat to a religious organization in Texas; CISA&#x27;s exploited-vulnerabilities catalog remaining at version 2026.12.18; public chatter; and reporting contacts.</description>
+</item>
 <item>
 <title>OSINT Situation Report — U.S. Threat, Cyber &amp; Holiday Security Update (Dec 19, 2026)</title>
 <link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-dec-19-2026.html</link>
