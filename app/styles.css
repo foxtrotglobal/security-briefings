@@ -165,6 +165,8 @@ main{padding-top:16px;padding-bottom:calc(32px + var(--safe-bottom))}
 .share-opt[data-share-platform="copy"] .so-ic,.share-opt[data-share-platform="native"] .so-ic{background:#12325c}
 .share-opt[data-share-platform="x"] .so-ic{background:#0b0f14;border-color:#2b3a4d}
 .share-opt.copied .so-ic{background:#1f7a3a;border-color:#2a9a4c;color:#fff}
+.share-opt .so-ic-sitrp{padding:0;overflow:hidden;background:#061a33}
+.share-opt .so-ic-sitrp img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 .share-bg{z-index:55}
 .share-sheet{z-index:56}
 @media (max-width:340px){.share-opt .so-ic{width:42px;height:42px}}

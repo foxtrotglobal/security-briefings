@@ -1,5 +1,5 @@
 /* OSINT Briefings app service worker */
-const VERSION = "osint-app-v9";
+const VERSION = "osint-app-v10";
 const SHELL = [
   "./",
   "./index.html",
@@ -8,7 +8,8 @@ const SHELL = [
   "./manifest.webmanifest",
   "../apple-touch-icon.png?v=5",
   "../favicon-512.png?v=5",
-  "../favicon.ico?v=5"
+  "../favicon.ico?v=5",
+  "../img/sitrp-icon.png"
 ];
 
 self.addEventListener("install", (event) => {

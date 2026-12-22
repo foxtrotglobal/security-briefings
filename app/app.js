@@ -182,6 +182,7 @@
       a.appendChild(ic);
       a.appendChild(el("span", "so-tx", p.label));
       container.appendChild(a);
+      if (p.id === "whatsapp") container.appendChild(buildSitrpButton(target));
     });
     var copy = el("button", "share-opt");
     copy.type = "button";
@@ -210,6 +211,41 @@
     }
   }
 
+  /* SiTRP has no public web share URL. Open the device share sheet (where SiTRP appears
+     if installed); if the browser has no share sheet, copy the title and link instead. */
+  function buildSitrpButton(target) {
+    var b = el("button", "share-opt");
+    b.type = "button";
+    b.dataset.sharePlatform = "sitrp";
+    b.dataset.shareContext = target.context;
+    b.dataset.shareUrl = target.url;
+    b.dataset.shareTitle = target.title;
+    b.setAttribute("aria-label", "Share " + (target.context === "app" ? "app" : "report") + " to SiTRP");
+    var ic = el("span", "so-ic so-ic-sitrp");
+    var img = document.createElement("img");
+    img.src = "../img/sitrp-icon.png";
+    img.alt = "";
+    img.width = 48; img.height = 48;
+    img.loading = "lazy"; img.decoding = "async";
+    ic.appendChild(img);
+    ic.setAttribute("aria-hidden", "true");
+    b.appendChild(ic);
+    b.appendChild(el("span", "so-tx", "SiTRP"));
+    return b;
+  }
+
+  function shareToSitrp(btn) {
+    var title = btn.dataset.shareTitle || "";
+    var url = btn.dataset.shareUrl || location.href;
+    if (typeof navigator.share === "function") {
+      navigator.share({ title: title, text: title, url: url }).catch(function () {});
+      return;
+    }
+    copyText(title ? title + "\n" + url : url).then(function () {
+      toast("Link copied. Paste it into SiTRP.");
+    }, function () { toast(url); });
+  }
+
   function onShareGridClick(e) {
     trackShareClick(e);
     var copy = e.target.closest('[data-share-platform="copy"]');
@@ -223,6 +259,8 @@
       }, function () { toast(url); });
       return;
     }
+    var sitrp = e.target.closest('[data-share-platform="sitrp"]');
+    if (sitrp) { shareToSitrp(sitrp); return; }
     var more = e.target.closest('[data-share-platform="native"]');
     if (more && navigator.share) {
       navigator.share({ title: more.dataset.shareTitle, text: more.dataset.shareTitle, url: more.dataset.shareUrl }).catch(function () {});
@@ -256,7 +294,7 @@
 
 
   /* ---------- Analytics (GoatCounter events; no-op if count.js is blocked) ---------- */
-  var SHARE_PLATFORMS = ["x", "facebook", "linkedin", "whatsapp", "reddit", "email", "copy", "native"];
+  var SHARE_PLATFORMS = ["x", "facebook", "linkedin", "whatsapp", "sitrp", "reddit", "email", "copy", "native"];
   function gcTrack(path, title) {
     try {
       if (window.goatcounter && typeof window.goatcounter.count === "function") {
