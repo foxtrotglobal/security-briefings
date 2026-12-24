@@ -6,7 +6,14 @@
 <atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
 <description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 19:30:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 14:00:00 +0000</lastBuildDate>
+<item>
+<title>OSINT Situation Report — Christmas Eve Threat Deep Dive &amp; New Year's Gatherings Outlook (Dec 24, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-christmas-eve-nye-deep-dive-dec-24-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-christmas-eve-nye-deep-dive-dec-24-2026.html</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 -0600</pubDate>
+<description>Christmas Eve deep dive covering all 50 states plus DC, with deep dives on New York City and Washington, DC and an outlook for New Year's Eve gatherings. DHS NTAS shows no current advisories, and no public notice names a specific plot against a U.S. Christmas or New Year's venue, but risk into New Year's Eve is elevated. Adds the all-states deep dive: CNN's Dec 19 reporting on Iran-linked chemical, biological or dirty-bomb plans against senior officials in DC, the thwarted St. Petersburg, Florida mass-shooting plot, the Pennsylvania FBI watchlist arrests, Rubio's Dec 18 terror designation and Patel's Dec 23 arrest totals; a state-by-state coverage table; international developments; a Global Events bulletin with sources; and reporting contacts.</description>
+</item>
 <item>
 <title>OSINT Situation Report — 50-State Holiday Threat Sweep (Dec 22, 2026)</title>
 <link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-50-state-holiday-threat-sweep-dec-22-2026.html</link>
