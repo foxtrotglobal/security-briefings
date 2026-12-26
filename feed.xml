@@ -6,7 +6,14 @@
 <atom:link href="https://foxtrotglobal.github.io/security-briefings/feed.xml" rel="self" type="application/rss+xml"/>
 <description>OSINT threat, safety and travel briefings for the public. OPEN SOURCE — PUBLIC RELEASE.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 14:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 03:55:00 +0000</lastBuildDate>
+<item>
+<title>OSINT Situation Report — Worldwide Scan (Dec 25, 2026)</title>
+<link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-worldwide-scan-dec-25-2026.html</link>
+<guid isPermaLink="true">https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-worldwide-scan-dec-25-2026.html</guid>
+<pubDate>Fri, 25 Dec 2026 21:55:00 -0600</pubDate>
+<description>Quick worldwide OSINT scan as of about 8:45 PM CT on Friday, Dec 25, 2026, covering the Middle East, Asia, Africa, Europe, the United States and Latin America. Over the holiday, the main security news was a deadly suicide bombing in Pakistan, heavy fighting in the Lake Chad region, and rising tension around Iran, Iraq, and the Gulf. In the United States, DHS still lists no current national terrorism advisory, and no confirmed nationwide plot was found. This was a quick scan, not a full state-by-state sweep.</description>
+</item>
 <item>
 <title>OSINT Situation Report — Christmas Eve Threat Deep Dive &amp; New Year's Gatherings Outlook (Dec 24, 2026)</title>
 <link>https://foxtrotglobal.github.io/security-briefings/posts/osint-situation-report-christmas-eve-nye-deep-dive-dec-24-2026.html</link>
