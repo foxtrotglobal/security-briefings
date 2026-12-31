@@ -27,7 +27,7 @@
 
   <link rel="icon" href="happy-new-year-2027/favicon.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="happy-new-year-2027/apple-touch-icon.png">
-  <link rel="stylesheet" href="happy-new-year-2027/styles.css?v=foxtrot-logo">
+  <link rel="stylesheet" href="happy-new-year-2027/styles.css?v=exit-button">
 </head>
 <body>
   <div id="stage">
@@ -56,6 +56,8 @@
       </a>
     </nav>
 
+    <a id="exit" class="exit-foxtrot" href="https://foxtrotglobal.com" target="_self">Exit to Foxtrot Global</a>
+
     <button id="mute" class="mute" type="button" hidden aria-pressed="false" aria-label="Mute fireworks">
       <span class="mute-icon" aria-hidden="true">🔊</span>
     </button>
@@ -73,9 +75,10 @@
     <style>
       #intro { display: none; }
       .greeting, .apps { opacity: 1; }
+      .exit-foxtrot { animation: exit-delayed 450ms ease-out 4s forwards; }
     </style>
   </noscript>
 
-  <script src="happy-new-year-2027/show.js" defer></script>
+  <script src="happy-new-year-2027/show.js?v=exit-button" defer></script>
 </body>
 </html>

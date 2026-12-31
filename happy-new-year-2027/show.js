@@ -376,8 +376,25 @@
     state.raf = 0;
   }
 
+  const exitLink = document.getElementById("exit");
+  let exitTimer = null;
+
+  function scheduleExit() {
+    if (exitTimer !== null) return;
+    exitTimer = window.setTimeout(() => {
+      exitLink.classList.add("visible");
+    }, 4000);
+  }
+
+  ["pointerdown", "click"].forEach((type) => {
+    exitLink.addEventListener(type, (event) => {
+      event.stopPropagation();
+    });
+  });
+
   async function lightUp() {
     if (state.running) return;
+    scheduleExit();
     await audio.unlock();
     audio.setMuted(false);
     state.muted = false;
