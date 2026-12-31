@@ -68,10 +68,10 @@ body {
 .greeting {
   position: relative;
   z-index: 2;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
+  justify-items: center;
   min-height: 100%;
   padding: calc(28px + var(--safe-top)) 20px calc(168px + var(--safe-bottom));
   text-align: center;
@@ -143,7 +143,7 @@ body.lit .apps {
   display: flex;
   justify-content: center;
   gap: clamp(28px, 10vw, 56px);
-  padding: 28px calc(16px + var(--safe-left)) calc(18px + var(--safe-bottom));
+  padding: 28px calc(16px + var(--safe-left)) calc(38px + var(--safe-bottom));
   background: linear-gradient(180deg, transparent, rgba(5, 8, 20, 0.78) 42%, rgba(5, 8, 20, 0.92));
   opacity: 0;
   transform: translateY(12px);
@@ -213,6 +213,7 @@ body.lit .apps {
 }
 
 .intro-copy {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -249,6 +250,45 @@ body.lit .apps {
 
 .start:active {
   transform: scale(0.98);
+}
+
+/* Foxtrot Global badge */
+.greeting-content {
+  grid-row: 2;
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foxtrot-placement {
+  grid-row: 3;
+  grid-column: 1;
+  align-self: stretch;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.foxtrot-logo {
+  display: block;
+  flex: none;
+  width: clamp(150px, 40vw, 176px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  pointer-events: none;
+  filter:
+    drop-shadow(0 0 10px rgba(190, 205, 255, 0.28))
+    drop-shadow(0 0 26px rgba(255, 214, 140, 0.22));
+}
+
+.foxtrot-intro {
+  position: absolute;
+  top: calc(100% + 32px);
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 @keyframes pulse {
